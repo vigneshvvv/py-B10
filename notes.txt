@@ -1,0 +1,21 @@
+math operations
+
++ = addition 
+- = sub
+* = multiplication
+/ = division
+% = modulus
+
+
+== -> equal to  -> True/False
+!= -> not equal to 
+
+
+if (condition a == b):
+    print()
+else:
+    operation
+
+
+[10, 20, 30, 40, 50]
+ 0   1   2  3     4 

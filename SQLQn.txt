@@ -1,0 +1,23 @@
+Explain the difference between Primary Key and Foreign Key.
+What is the difference between WHERE and HAVING clauses?
+Explain the difference between DELETE and DROP commands.
+
+Create a table named Employee with the following columns:
+Column Name	    Data Type
+emp_id	          INT
+emp_name	    VARCHAR(50)
+age	              INT
+salary	        DECIMAL(10,2)
+department_id	  INT
+
+Insert three employee records into the Employee table.
+Display all employee records.
+Display employees whose salary is greater than 30000.
+Delete the employee record whose emp_id is 103.
+What is a JOIN in SQL?
+Why do we use JOINs in SQL?`
+What is the difference between INNER JOIN and OUTER JOIN?
+What is an INNER JOIN?
+What is a LEFT JOIN?
+What is a RIGHT JOIN?
+What is a FULL OUTER JOIN?

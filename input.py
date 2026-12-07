@@ -1,0 +1,10 @@
+# a = input("Enter a number A: ")
+# c = int(a)
+# b = input("Enter a number B: ")
+# d= int(b)
+# print(c+d)
+
+a = int(input("Enter a number A: "))
+b = int(input("Enter a number B: "))
+print(a == b)
+print(a+b)
